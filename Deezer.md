@@ -1,5 +1,29 @@
 # Introduction
 
+# How to get an ARL?
+To authenticate with Deezer, you need to obtain the ARL token from your browser's cookies. Follow the instructions for your preferred browser:
+
+## Google Chrome
+1. Open [Deezer.com](https://www.deezer.com/) and log in to your account.
+2. Press F12 or Ctrl + Shift + I to open the Developer Tools.
+3. Navigate to the Application tab.
+4. In the left sidebar, expand Storage → Cookies and select https://www.deezer.com.
+5. Find the ARL cookie in the list and copy its value.
+
+## Mozilla Firefox
+1. Open [Deezer.com](https://www.deezer.com/) and log in.
+2. Press F12 or Ctrl + Shift + I to open the Developer Tools.
+3. Go to the Storage tab.
+4. Expand Cookies and select https://www.deezer.com.
+5. Locate the ARL cookie and copy its value.
+
+## Opera
+1. Open [Deezer.com](https://www.deezer.com/) and log in.
+2. Press F12 or Ctrl + Shift + I to open the Developer Tools.
+3. Go to the Application tab.
+4. Expand Storage → Cookies and select https://www.deezer.com.
+5. Find the ARL cookie in the list and copy its value.
+
 # Methods
 ## search_tracks
 Searches tracks on a given query.
