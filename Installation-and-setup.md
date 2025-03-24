@@ -27,7 +27,10 @@ async def main():
 asyncio.run(main())
 ```
 
+Instructions for obtaining a [Deezer ARL](https://github.com/drhspfn/musichelper/wiki/Deezer#how-to-get-an-arl)
+
 p.s: Initialization is possible both inside and outside of an asynchronous context, but with asynchronous initialization there will be a ~1 second block for Deezer initialization (todo:)
+
 
 
 ## Logging
