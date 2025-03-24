@@ -2,6 +2,8 @@
 
 # Methods
 ## search_tracks
+Searches tracks on a given query.
+
 ### Arguments
 |name|type|description|
 |-|-|-|
@@ -14,6 +16,7 @@
 
 
 ## get_track
+Gets the track info using the Deezer API.
 ### Arguments
 |name|type|description|
 |-|-|-|
@@ -26,6 +29,9 @@
 
 
 ## get_track_tags
+Gets the possible ID3 tags of the track.
+
+
 ### Arguments
 |name|type|description|
 |-|-|-|
